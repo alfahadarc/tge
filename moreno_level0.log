@@ -1,0 +1,12 @@
+Loading training datasets
+Generating training perturbations
+Generating training features
+Fitting T-GAE
+Traceback (most recent call last):
+  File "/research2/abdfahad/SST/CompareCode/T-GAE-main/graphMatching.py", line 138, in <module>
+    main(args)
+  File "/research2/abdfahad/SST/CompareCode/T-GAE-main/graphMatching.py", line 123, in main
+    fit_TGAE(len(train_set)*(no_training_samples_per_graph+1),model,epoch, train_loader, train_features, device, lr, args.level, args.dataset, args.model, args.algorithm, args.eval_interval)
+  File "/research2/abdfahad/SST/CompareCode/T-GAE-main/graphMatching.py", line 64, in fit_TGAE
+    A_pred = torch.sigmoid(torch.matmul(z,z.t()))
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 2.00 GiB (GPU 0; 15.77 GiB total capacity; 12.57 GiB already allocated; 416.19 MiB free; 14.99 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
